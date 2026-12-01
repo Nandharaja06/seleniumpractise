@@ -12,7 +12,7 @@ public class Main
         driver.get("https://www.automationexercise.com/");
         driver.findElement(By.xpath("//*[@id=\"header\"]/div/div/div/div[2]/div/ul/li[4]/a")).click();
         driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/input[2]")).sendKeys("nandha");
-        driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/input[3]")).sendKeys("nandharaja@gmail.com");
+        driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/input[3]")).sendKeys("nandharaja6666966@gmail.com");
         Thread.sleep(6000);
         driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div[3]/div/form/button")).click();
         driver.findElement(By.xpath("//*[@id=\"uniform-id_gender1\"]")).click();
@@ -29,6 +29,11 @@ public class Main
 
          driver.findElement(By.xpath("//*[@id=\"form\"]/div/div/div/div/a")).click();
         Thread.sleep(1000);
+        driver.findElement(By.xpath("//*[@id=\"header\"]/div/div/div/div[2]/div/ul/li[2]/a")).click();
+        driver.findElement(By.xpath("//*[@id=\"search_product\"]")).sendKeys("Soft Stretch Jeans");
+        driver.findElement(By.xpath("//*[@id=\"submit_search\"]")).click();
+        driver.findElement(By.xpath("/html/body/section[2]/div/div/div[2]/div/div[2]/div/div[2]/ul/li/a")).click();
+        driver.findElement(By.xpath("/html/body/section/div/div/div[2]/div[2]/div[2]/div/span/button")).click();
 
     }
 }
